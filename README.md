@@ -7,7 +7,7 @@ Hi, I'm **Jalitha Supeshala** 👋 — creator of **ECHO: THE LAST SIGNAL**.
 ## 🎮 Featured project
 
 ### ECHO: THE LAST SIGNAL
-A 2D dark-fantasy action platformer. Hero **Nero** searches for his missing sister **Lira** after *The Great Quiet* stole all sound, guided by **Nyra**, the winged Echo Guardian.
+A 2D dark-fantasy action platformer about the last light of a silenced world (sometimes searched as “ECHO last light”). Hero **Nero** searches for his missing sister **Lira** after *The Great Quiet* stole all sound, guided by **Nyra**, the winged Echo Guardian.
 
 - Originally built as a browser game with a custom JavaScript Canvas engine
 - Now being rebuilt in **Godot** (GDScript) for Android / Google Play
@@ -27,7 +27,7 @@ A 2D dark-fantasy action platformer. Hero **Nero** searches for his missing sist
 |---|---|
 | [ECHO: THE LAST SIGNAL](https://github.com/jalitha-supeshala/echo-the-last-signal) | 2D dark-fantasy action platformer (browser version source) |
 | [IGI 2: Covert Strike — Web](https://github.com/jalitha-supeshala/igi2-covert-web) | Browser WebGL mission prototype |
-| [Pro PDF Maker](https://github.com/jalitha-supeshala/pro-pdf-maker) | Web PDF tool — [live site](https://pro-pdf-maker.vercel.app/) |
+| [Pro PDF Maker](https://github.com/jalitha-supeshala/pro-pdf-maker) | Online PDF maker / web PDF tool — [live site](https://pro-pdf-maker.vercel.app/) |
 
 ## 🌐 Portfolio
 
