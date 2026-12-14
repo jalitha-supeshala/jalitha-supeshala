@@ -1,4 +1,6 @@
-# Hi, I'm Jalitha Supeshala 👋
+# Jalitha Supeshala — Game Developer & Web Developer
+
+Hi, I'm **Jalitha Supeshala** 👋 — creator of **ECHO: THE LAST SIGNAL**.
 
 **Game developer & web developer** building dark-fantasy games and useful web tools.
 
@@ -27,9 +29,17 @@ A 2D dark-fantasy action platformer. Hero **Nero** searches for his missing sist
 | [IGI 2: Covert Strike — Web](https://github.com/jalitha-supeshala/igi2-covert-web) | Browser WebGL mission prototype |
 | [Pro PDF Maker](https://github.com/jalitha-supeshala/pro-pdf-maker) | Web PDF tool — [live site](https://pro-pdf-maker.vercel.app/) |
 
+## 🌐 Portfolio
+
+- Portfolio website: [jalitha-supeshala.github.io](https://jalitha-supeshala.github.io/)
+- GitHub profile: [github.com/jalitha-supeshala](https://github.com/jalitha-supeshala)
+
 ## 📫 Contact
 
 - GitHub: [@jalitha-supeshala](https://github.com/jalitha-supeshala)
 - Email: jalithasupeshala5@gmail.com
 
 > Always learning, always building. 🌱
+
+---
+*Jalitha Supeshala · game developer · Godot developer · web developer · ECHO: THE LAST SIGNAL · Sri Lanka*
